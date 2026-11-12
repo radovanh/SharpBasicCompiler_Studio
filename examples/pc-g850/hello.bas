@@ -1,0 +1,14 @@
+10 REM hello.bas -- SBC M1 smoke test: text, counting, keys
+20 CLS
+30 PRINT "HELLO FROM SBC"
+40 FOR I = 1 TO 5
+50   PRINT I; " SQUARED ="; I * I
+60 NEXT I
+70 PRINT "-7\2=";-7 \ 2;" -7MOD2=";-7 MOD 2
+80 PRINT "PRESS A KEY";
+90 K$ = INKEY$
+100 IF K$ = "" THEN 90
+110 LOCATE 0, 5 : PRINT "KEY CODE"; ASC(K$);
+120 IF INKEY$ <> "" THEN 120
+130 IF INKEY$ = "" THEN 130
+140 END
