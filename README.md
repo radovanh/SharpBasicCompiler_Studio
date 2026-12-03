@@ -68,6 +68,6 @@ The full command list is in `SBCStudio-commands.md`.
 
 The source code of SBC is not part of this distribution. Questions about this build go to the author. See `LICENSE.md` for what you may and may not do with this software.
 
-![GitHub all releases](https://shields.io)
+![GitHub all releases](https://img.shields.io/github/downloads/radovanh/SharpBasicCompiler_Studio/total)
 
 
